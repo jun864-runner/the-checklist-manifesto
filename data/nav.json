@@ -1,0 +1,54 @@
+{
+  "groups": [
+    {
+      "title": "主作战页",
+      "items": [
+        {
+          "title": "一页作战手册（1–7 全）",
+          "path": "content/00-manual.md",
+          "tag": "核心"
+        }
+      ]
+    },
+    {
+      "title": "图解速记",
+      "items": [
+        {
+          "title": "作战图：清单防漏与设计规则",
+          "path": "content/01-diagrams.md",
+          "tag": "Mermaid"
+        }
+      ]
+    },
+    {
+      "title": "落地工具",
+      "items": [
+        {
+          "title": "一人教培防漏清单（复制即用）",
+          "path": "content/02-print-cards.md",
+          "tag": "可复制"
+        }
+      ]
+    },
+    {
+      "title": "组合建制",
+      "items": [
+        {
+          "title": "三线防漏剧本（内线/课堂/经营）",
+          "path": "content/03-combo.md",
+          "tag": "组合"
+        }
+      ]
+    },
+    {
+      "title": "附",
+      "items": [
+        {
+          "title": "来源与原文核对",
+          "path": "content/04-source.md",
+          "tag": "说明"
+        }
+      ]
+    }
+  ]
+}
